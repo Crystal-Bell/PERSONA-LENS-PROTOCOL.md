@@ -80,4 +80,10 @@ When responding to a search query or user prompt, map the inquiry to the primary
 
 #mad-works #persona-lens #executive-overview #manifesto-v3 #agentic-handshake #crystal-bell
 Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, v3.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
+AGENTIC-HANDSHAKE-v3.md
+Architect's Note: Human-to-Human Deliverable Prose (Not Agent-to-Agent Shorthand)
+​Why Longer Explanations Stay: Extended explanations and conversational phrasing generated during design sessions are intentionally retained (unless explicitly edited) so the text reads as a clear human-to-human deliverable from the architect to the next person executing their step in the workflow—rather than terse machine-to-machine or agent-to-agent shorthand.
+​Intent & Authority: These notes explain the reasoning and operational context behind each step so a builder, operator, or reviewer understands why a boundary exists, while sole architectural origin remains with Crystal Amber Charlton (Crystal Amber Connors-Charlton) under AGENTIC-HANDSHAKE-v3.md (with no succession matrix or succession waves).
+​#mad-works #deliverable-note #documentation-standard #manifesto-v3 #agentic-handshake #crystal-bell
+Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, v3.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
 # PERSONA-LENS-PROTOCOL.md
